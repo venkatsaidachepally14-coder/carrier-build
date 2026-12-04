@@ -1,0 +1,6 @@
+{
+  "name": "CareerOS",
+  "description": "Personal AI Career Companion helping Indian students from Class 10, Intermediate, diploma, and college discover careers, build skills, ship projects, and become job-ready.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
